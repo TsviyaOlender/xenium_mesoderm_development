@@ -79,7 +79,7 @@ The `region` numbers are labels defined in `xenium_crop_v1.R`. Regions 1, 3, 4 a
 
 ## Parameters
 
-Run parameters are kept in a separate R file. `params_neural_tube_26.R` is an example from a neural tube analysis. Copy it, edit the values, and run it where `xenium_crop_v1.R` says `# RUN params file!!!`:
+Run parameters are kept in a separate R file. `params_example_26.R` is an example from a neural tube analysis. Copy it, edit the values, and run it where `xenium_crop_v1.R` says `# RUN params file!!!`:
 
 ```r
 source("params_neural_tube_26.R")
