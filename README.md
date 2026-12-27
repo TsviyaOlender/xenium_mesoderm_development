@@ -15,8 +15,8 @@ The study profiles four human embryos (Carnegie stages 10, 12, 14 and 15) with t
 | `xenium_crop_v1.R` | Main analysis of selected tissues: extracts the cells chosen in Xenium Explorer from several regions, merges them and clusters them |
 | `xenium_trajectory_v1.R` | Trajectory and pseudotime analysis with Monocle3 |
 | `xenium_functions_V1.R` | Helper functions sourced by `xenium_crop_v1.R` |
-| `params_neural_tube_26.R` | Example parameters file for `xenium_crop_v1.R` |
-| `Neural_tube_info.csv` | Example metadata table listing the selected areas to extract |
+| `params_example_26.R` | Example parameters file for `xenium_crop_v1.R` |
+| `example_info.csv` | Example metadata table listing the selected areas to extract |
 
 ## Workflow
 
