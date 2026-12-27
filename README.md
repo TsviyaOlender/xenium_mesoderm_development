@@ -164,6 +164,7 @@ The cluster assignment CSV files are intended for viewing the clusters in Xenium
 
 If you use this code, please cite the manuscript above. The full reference will be added on publication.
 
-## Liscence
+## License
+This code is distributed under the MIT License. See the
+[LICENSE](LICENSE) file for details.
 
-Questions about the code: Tsviya Olender, Department of Molecular Genetics, Weizmann Institute of Science. Please open an issue in this repository.
